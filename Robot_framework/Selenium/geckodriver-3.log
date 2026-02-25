@@ -1,0 +1,14 @@
+1771477096197	geckodriver	INFO	Listening on 127.0.0.1:64209
+1771477099341	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "--remote-debugging-port" "64210" "--remote-allow-hosts" "localhost" "-no-remote" "-profile" "C:\\Users\\deepa\\AppData\\Local\\Temp\\rust_mozprofileLe78CR"
+console.warn: services.settings: Ignoring preference override of remote settings server
+console.warn: services.settings: Allow by setting MOZ_REMOTE_SETTINGS_DEVTOOLS=1 in the environment
+Dynamically enable window occlusion 0
+1771477101017	Marionette	INFO	Marionette enabled
+1771477101510	Marionette	INFO	Listening on port 55981
+WebDriver BiDi listening on ws://127.0.0.1:64210
+Read port: 55981
+1771477101855	RemoteAgent	WARN	TLS certificate errors will be ignored for this session
+console.error: [Exception... "Favicon at "https://rahulshettyacademy.com/AutomationPractice/images/rs_logo.png" is too large."  nsresult: "0x80004005 (NS_ERROR_FAILURE)"  location: "JS frame :: resource:///modules/FaviconLoader.sys.mjs :: decodeImage :: line 85"  data: no]
+1771477140761	Marionette	INFO	Stopped listening on port 55981
+Dynamically enable window occlusion 1
+console.warn: TopSitesFeed: Failed to fetch data from MARS server: NetworkError when attempting to fetch resource.

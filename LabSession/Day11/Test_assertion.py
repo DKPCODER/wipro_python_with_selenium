@@ -1,4 +1,5 @@
 # -------- None assertion --------
+import pytest_check as check
 def test_none_pass():
     value = None
     assert value is None

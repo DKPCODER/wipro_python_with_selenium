@@ -3,7 +3,7 @@ Library    SeleniumLibrary
 
 *** Variables ***
 ${url}        https://rahulshettyacademy.com/AutomationPractice/
-${browser}    firefox
+${browser}      chrome
 
 *** Test Cases ***
 Verify Drop Downs

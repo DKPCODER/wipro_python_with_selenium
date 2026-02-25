@@ -1,21 +1,25 @@
+import pytest
 import pytest_check as check
 
-def test_mixed_assertions():
 
-    print("Check math pass")
-    check.equal(2 + 2, 4)
+# ---------------- HARD ASSERTION ----------------
+def test_hard_assert():
+    print("Hard assert test started")
 
-    print("Check substring pass")
-    check.is_in("log", "logout")
+    assert 2 + 2 == 4          # pass
+    assert "py" in "pytest"    # pass
+    assert 10 > 50             # fail → test stops here
 
-    print("Check greater pass")
-    check.greater(20, 10)
+    print("This line will NOT execute")
 
-    print("Check multiplication fail")
-    check.equal(5 * 2, 11)
+print("Hello guys ")
+# ---------------- SOFT ASSERTION ----------------
+def test_soft_assert():
+    print("Soft assert test started")
 
-    print("Check role fail")
-    check.is_in("admin", "user")
+    check.equal(2 + 2, 4, "Math correct")          # pass
+    check.is_in("py", "pytest", "Substring present") # pass
+    check.greater(10, 50, "Number comparison wrong") # fail
+    check.equal("admin", "user", "Username mismatch") # fail
 
-    print("Check less fail")
-    check.less(50, 10)
+    print("This line WILL execute")

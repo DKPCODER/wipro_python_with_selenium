@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.12.7 on win32)" generated="2026-02-20T12:32:09.124804" rpa="false" schemaversion="5">
+<suite id="s1" name="Download" source="C:\Users\deepa\OneDrive\Desktop\Python_Project\Robot_framework\Selenium\SessionQuestion\download.robot">
+<test id="s1-t1" name="Verify Link Texts" line="8">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-20T12:32:10.138430" level="INFO">Opening browser 'chrome' to base url 'https://www.amazon.in/'.</msg>
+<arg>${URL}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-20T12:32:10.137424" elapsed="4.371654"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-20T12:32:14.509078" elapsed="0.344011"/>
+</kw>
+<kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
+<arg>5s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2026-02-20T12:32:14.853089" elapsed="0.003531"/>
+</kw>
+<kw name="Get WebElements" owner="SeleniumLibrary">
+<msg time="2026-02-20T12:32:25.496470" level="INFO">${links} = [&lt;selenium.webdriver.remote.webelement.WebElement (session="8710eda351a77734af839869e0b5e02b", element="f.9C2CC8FF90A89288DE2358621B7D47E6.d.CA5F132F45E61D4598C3B79EE0A134D4.e.4")&gt;, &lt;selenium.webdrive...</msg>
+<var>${links}</var>
+<arg>xpath://a</arg>
+<doc>Returns a list of WebElement objects matching the ``locator``.</doc>
+<status status="PASS" start="2026-02-20T12:32:14.857132" elapsed="10.640340"/>
+</kw>
+<for flavor="IN">
+<iter>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-20T12:32:25.553199" level="INFO">${text} = </msg>
+<var>${text}</var>
+<arg>${link}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T12:32:25.498467" elapsed="0.054732"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T12:32:25.568803" level="INFO">${href} = None</msg>
+<var>${href}</var>
+<arg>${link}</arg>
+<arg>href</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T12:32:25.553199" elapsed="0.015604"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Text: ${text}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-20T12:32:25.568803" elapsed="0.002534"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<msg time="2026-02-20T12:32:25.572338" level="FAIL">ValueError: Argument 'stream' got value 'None' (None) that cannot be converted to 'stdout' or 'stderr'.</msg>
+<arg>URL:</arg>
+<arg>${href}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="FAIL" start="2026-02-20T12:32:25.571337" elapsed="0.003009">ValueError: Argument 'stream' got value 'None' (None) that cannot be converted to 'stdout' or 'stderr'.</status>
+</kw>
+<var name="${link}">&lt;selenium.webdriver.remote.webelement.WebElement (session="8710eda351a77734af839869e0b5e02b", element="f.9C2CC8FF90A89288DE2358621B7D47E6.d.CA5F132F45E61D4598C3B79EE0A134D4.e.4")&gt;</var>
+<status status="FAIL" start="2026-02-20T12:32:25.498467" elapsed="0.076875">ValueError: Argument 'stream' got value 'None' (None) that cannot be converted to 'stdout' or 'stderr'.</status>
+</iter>
+<var>${link}</var>
+<value>@{links}</value>
+<status status="FAIL" start="2026-02-20T12:32:25.497472" elapsed="0.077870">ValueError: Argument 'stream' got value 'None' (None) that cannot be converted to 'stdout' or 'stderr'.</status>
+</for>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="NOT RUN" start="2026-02-20T12:32:25.575342" elapsed="0.000000"/>
+</kw>
+<status status="FAIL" start="2026-02-20T12:32:10.134430" elapsed="15.440912">ValueError: Argument 'stream' got value 'None' (None) that cannot be converted to 'stdout' or 'stderr'.</status>
+</test>
+<status status="FAIL" start="2026-02-20T12:32:09.128061" elapsed="16.449813"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Download" id="s1" pass="0" fail="1" skip="0">Download</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
