@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.12.7 on win32)" generated="2026-03-02T00:36:54.043698" rpa="false" schemaversion="5">
+<suite id="s1" name="Check" source="C:\Users\deepa\OneDrive\Desktop\Python_Project\check.robot">
+<kw name="Open Browser To Application" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-03-02T00:36:54.811910" level="INFO">Opening browser 'chrome' to base url 'https://opensource-demo.orangehrmlive.com/'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-03-02T00:36:54.811910" elapsed="19.012990"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-03-02T00:37:13.824900" elapsed="0.054430"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>name:username</arg>
+<arg>15s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-02T00:37:13.879758" elapsed="1.879015"/>
+</kw>
+<status status="PASS" start="2026-03-02T00:36:54.804542" elapsed="20.954231"/>
+</kw>
+<test id="s1-t1" name="Verify Dashboard After Login" line="23">
+<kw name="Login To Application" type="SETUP">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>name:username</arg>
+<arg>15s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-02T00:37:15.758773" elapsed="0.033659"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-02T00:37:15.794451" level="INFO">Typing text 'Admin' into text field 'name:username'.</msg>
+<arg>name:username</arg>
+<arg>${username}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-02T00:37:15.794451" elapsed="0.170380"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-03-02T00:37:15.977550" level="INFO">Typing text 'admin123' into text field 'name:password'.</msg>
+<arg>name:password</arg>
+<arg>${password}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-02T00:37:15.964831" elapsed="0.234736"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-03-02T00:37:16.199567" level="INFO">Clicking button 'xpath://button[@type='submit']'.</msg>
+<arg>xpath://button[@type='submit']</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-02T00:37:16.199567" elapsed="0.177844"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath://h6[text()='Dashboard']</arg>
+<arg>15s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-02T00:37:16.377411" elapsed="3.215266"/>
+</kw>
+<arg>Admin</arg>
+<arg>admin123</arg>
+<status status="PASS" start="2026-03-02T00:37:15.758773" elapsed="3.833904"/>
+</kw>
+<kw name="Get Page Title">
+<kw name="Get Title" owner="SeleniumLibrary">
+<msg time="2026-03-02T00:37:19.613993" level="INFO">${title} = OrangeHRM</msg>
+<var>${title}</var>
+<doc>Returns the title of the current page.</doc>
+<status status="PASS" start="2026-03-02T00:37:19.592677" elapsed="0.021316"/>
+</kw>
+<return>
+<value>${title}</value>
+<status status="PASS" start="2026-03-02T00:37:19.613993" elapsed="0.000000"/>
+</return>
+<msg time="2026-03-02T00:37:19.613993" level="INFO">${title} = OrangeHRM</msg>
+<var>${title}</var>
+<status status="PASS" start="2026-03-02T00:37:19.592677" elapsed="0.021316"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${title}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-02T00:37:19.613993" elapsed="0.002011"/>
+</kw>
+<kw name="Logout From Application" type="TEARDOWN">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-03-02T00:37:19.619773" level="INFO">Clicking element 'xpath://span[@class='oxd-userdropdown-tab']'.</msg>
+<arg>xpath://span[@class='oxd-userdropdown-tab']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-02T00:37:19.617759" elapsed="0.157043"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>link:Logout</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-02T00:37:19.774802" elapsed="0.304285"/>
+</kw>
+<kw name="Click Link" owner="SeleniumLibrary">
+<msg time="2026-03-02T00:37:20.079087" level="INFO">Clicking link 'Logout'.</msg>
+<arg>Logout</arg>
+<doc>Clicks a link identified by ``locator``.</doc>
+<status status="PASS" start="2026-03-02T00:37:20.079087" elapsed="3.213798"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>name:username</arg>
+<arg>15s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-03-02T00:37:23.292885" elapsed="0.749724"/>
+</kw>
+<status status="PASS" start="2026-03-02T00:37:19.616004" elapsed="4.426605"/>
+</kw>
+<status status="PASS" start="2026-03-02T00:37:15.758773" elapsed="8.283836"/>
+</test>
+<kw name="Close Browser Session" type="TEARDOWN">
+<kw name="Close All Browsers" owner="SeleniumLibrary">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-03-02T00:37:24.050999" elapsed="2.472751"/>
+</kw>
+<status status="PASS" start="2026-03-02T00:37:24.050999" elapsed="2.472751"/>
+</kw>
+<status status="PASS" start="2026-03-02T00:36:54.043698" elapsed="32.480052"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Check" id="s1" pass="1" fail="0" skip="0">Check</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

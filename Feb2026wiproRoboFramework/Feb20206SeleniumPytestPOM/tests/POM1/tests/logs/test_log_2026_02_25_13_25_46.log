@@ -1,0 +1,6 @@
+2026-02-25 13:25:48,419 - INFO - ====== WebDriver manager ======
+2026-02-25 13:25:50,660 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-25 13:25:51,810 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-25 13:25:52,842 - INFO - Driver [C:\Users\deepa\.wdm\drivers\chromedriver\win64\145.0.7632.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-25 13:26:26,803 - INFO - Starting SauceDemo Test
+2026-02-25 13:26:27,514 - ERROR - Screenshot saved: C:\Users\deepa\OneDrive\Desktop\Python_Project\Feb20206SeleniumPytestPOM\tests\POM1\test1\screenshots\test_complete_order_flow[standard_user-secret_sauce]_2026_02_25_13_26_27.png

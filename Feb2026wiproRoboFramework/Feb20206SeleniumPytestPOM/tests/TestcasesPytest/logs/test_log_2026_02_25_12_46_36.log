@@ -1,0 +1,10 @@
+2026-02-25 12:46:37,128 - INFO - Launching browser
+2026-02-25 12:46:38,165 - INFO - Opening application
+2026-02-25 12:46:47,564 - INFO - Logging in with Admin
+2026-02-25 12:46:50,373 - INFO - Valid login successful
+2026-02-25 12:46:50,375 - INFO - Closing browser
+2026-02-25 12:46:52,684 - INFO - Launching browser
+2026-02-25 12:46:53,637 - INFO - Opening application
+2026-02-25 12:47:02,984 - INFO - Logging in with Admin
+2026-02-25 12:47:05,900 - ERROR - Screenshot saved: C:\Users\deepa\OneDrive\Desktop\Python_Project\Feb20206SeleniumPytestPOM\tests\TestcasesPytest\screenshots\test_login_with_excel[Admin-wrongpass]_2026_02_25_12_47_05.png
+2026-02-25 12:47:05,912 - INFO - Closing browser

@@ -1,0 +1,5 @@
+2026-02-25 13:00:47,007 - INFO - ====== WebDriver manager ======
+2026-02-25 13:00:50,386 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-25 13:00:51,560 - INFO - Get LATEST chromedriver version for google-chrome
+2026-02-25 13:00:52,533 - INFO - Driver [C:\Users\deepa\.wdm\drivers\chromedriver\win64\145.0.7632.117\chromedriver-win32/chromedriver.exe] found in cache
+2026-02-25 13:01:08,831 - ERROR - Screenshot saved: C:\Users\deepa\OneDrive\Desktop\Python_Project\Feb20206SeleniumPytestPOM\tests\Test2\screenshots\test_labsession_2026_02_25_13_01_08.png
